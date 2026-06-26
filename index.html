@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Pratik Motaa 😂</title>
+
+<style>
+body{
+margin:0;
+font-family:Arial,sans-serif;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+background:linear-gradient(45deg,#ff0080,#ffea00,#00f7ff,#00ff73);
+background-size:400% 400%;
+animation:bg 6s infinite alternate;
+overflow:hidden;
+}
+
+@keyframes bg{
+0%{background-position:left;}
+100%{background-position:right;}
+}
+
+.container{
+text-align:center;
+}
+
+h1{
+font-size:65px;
+color:white;
+text-shadow:0 0 20px black;
+animation:bounce 1s infinite;
+}
+
+@keyframes bounce{
+50%{transform:translateY(-15px);}
+}
+
+button{
+padding:18px 45px;
+font-size:25px;
+border:none;
+border-radius:40px;
+background:#ff0000;
+color:white;
+cursor:pointer;
+box-shadow:0 0 25px yellow;
+transition:.3s;
+}
+
+button:hover{
+transform:scale(1.15);
+background:#00ff00;
+color:black;
+}
+
+.confetti{
+position:absolute;
+width:12px;
+height:12px;
+background:white;
+animation:fall linear infinite;
+}
+
+@keyframes fall{
+from{
+transform:translateY(-100px) rotate(0deg);
+}
+to{
+transform:translateY(110vh) rotate(720deg);
+}
+}
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+<h1>PRATIK MOTAA 😂</h1>
+
+<button onclick="location.href='second.html'">
+CLICK HERE
+</button>
+</div>
+
+<script>
+for(let i=0;i<120;i++){
+let c=document.createElement("div");
+c.className="confetti";
+c.style.left=Math.random()*100+"vw";
+c.style.animationDuration=(Math.random()*3+2)+"s";
+c.style.background=`hsl(${Math.random()*360},100%,50%)`;
+document.body.appendChild(c);
+}
+</script>
+
+</body>
+</html>
